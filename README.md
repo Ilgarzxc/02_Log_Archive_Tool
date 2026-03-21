@@ -13,7 +13,7 @@ Tool to archive logs on a set schedule by compressing them and storing them in a
 
 ## Installation and usage
 1. Clone repo to your machine (one of the options to use: git clone https://github.com/Ilgarzxc/02_Log_Archive_Tool)
-2. Since we have multiple files in ./modules folder and all these files along with our system_stats.sh need to be executable, we need to start from a single-line command (should be executed from downloaded repo folder) find . -type f -name "*.sh" -exec chmod +x {} \; this command will make all .sh files in the designated folder executable for all users on this machine.
+2. Since we have multiple files in ./modules folder and all these files need to be executable, we need to start from a single-line command (should be executed from downloaded repo folder) find . -type f -name "*.sh" -exec chmod +x {} \; this command will make all .sh files in the designated folder executable for all users on this machine.
 3. Run the script: If you're currently in the repo directory (can be checked with pwd), then run it with ./logs_archive_tool.sh $1 (where $1 is the path to folder with logs which needs to be archived).
 
 # I/O example
